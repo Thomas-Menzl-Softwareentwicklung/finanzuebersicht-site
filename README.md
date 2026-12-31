@@ -37,7 +37,7 @@ gh api repos/Thomas-Menzl-Softwareentwicklung/finanzuebersicht-site/pages \
 3. Optional als Submodule im App-Repo:
 
 ```bash
-cd /Users/thomas/dev/finanzuebersicht/finanzuebersicht-1
+cd <Ordner des App-Repos>
 git submodule add https://github.com/Thomas-Menzl-Softwareentwicklung/finanzuebersicht-site.git website
 ```
 
